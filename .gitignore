@@ -36,3 +36,13 @@ nul
 *.swp
 *.swo
 *~
+
+# === Python ===
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+
+# Respaldos del tenant (datos personales)
+respaldo*/
+backup*/
