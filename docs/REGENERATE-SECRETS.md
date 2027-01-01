@@ -1,5 +1,8 @@
 # Guía para regenerar los 7 secrets del workflow
 
+> **Histórico:** `auto-activity.yml` ya no existe. Solo siguen en uso `AZURE_CLIENT_ID` y
+> `AZURE_TENANT_ID`; los demás secretos se pueden eliminar.
+
 Tu workflow `.github/workflows/auto-activity.yml` usa **7 secrets** de GitHub. Esta
 guía te dice dónde encontrar **cada valor** y cómo guardarlo de forma segura.
 
